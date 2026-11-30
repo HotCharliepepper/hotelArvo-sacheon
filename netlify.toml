@@ -4,5 +4,5 @@
 # Keep old repository-root files untouched; publish only this folder.
 
 [build]
-  publish = "."
-  command = ""
+  publish = "dist-search"
+  command = "node build-search.mjs"
