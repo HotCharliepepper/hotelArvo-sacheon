@@ -249,18 +249,18 @@
     renderRoomPhoto(0);
     if (announce) {
       setText('#room-announcement', `${room.korean}의 사진과 설명을 표시합니다.`);
-      // Keep the selected card in view on a narrow horizontal tab carousel.
-      const chosen = tabs.find(tab => tab.dataset.room === id);
-      const scroller = chosen?.parentElement;
-      if (chosen && scroller && window.matchMedia('(max-width: 850px)').matches) {
-        const target = chosen.offsetLeft - scroller.offsetLeft - (scroller.clientWidth - chosen.clientWidth) / 2;
-        scroller.scrollTo({left: Math.max(0, target), behavior: scrollBehavior()});
-      }
     }
   }
 
+  function showRoomPanel() {
+    roomPanel?.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+  }
+
   tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => selectRoom(tab.dataset.room));
+    tab.addEventListener('click', event => {
+      selectRoom(tab.dataset.room);
+      if (event.detail > 0) showRoomPanel();
+    });
     tab.addEventListener('keydown', event => {
       if (event.altKey || event.ctrlKey || event.metaKey) return;
       let target;
@@ -287,8 +287,8 @@
       closeDialog(compareDialog, false);
       selectRoom(button.dataset.choose);
       requestAnimationFrame(() => {
-        $('#rooms')?.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
-        focusElement(tabs.find(tab => tab.dataset.room === currentRoom));
+        focusElement(roomPanel);
+        showRoomPanel();
       });
     });
   });
