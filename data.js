@@ -326,16 +326,16 @@ window.ARVO = {
   ],
   "hero": {
     "relax": {
-      "src": "assets/images/arvo-signature-sauna-02.webp",
-      "alt": "시그니처 2인 사우나 객실의 침실과 창가"
+      "src": "assets/images/arvo-signature-sauna-lifestyle.webp",
+      "alt": "시그니처 2인 사우나 객실의 창가에서 쉬는 이용 연출 장면"
     },
     "lounge": {
       "src": "assets/images/signature-lounge.webp",
       "alt": "시그니처 객실 거실"
     },
     "bedroom": {
-      "src": "assets/images/signature-bedroom.webp",
-      "alt": "시그니처 객실 침실"
+      "src": "assets/images/arvo-vip-lifestyle.webp",
+      "alt": "VIP 객실 침대와 휴식 공간의 이용 연출 장면"
     },
     "work": {
       "src": "assets/images/pc-room.webp",
