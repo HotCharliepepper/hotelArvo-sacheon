@@ -225,7 +225,7 @@ window.ARVO = {
     },
     "twin": {
       "title": "Twin",
-      "korean": "트윈 계열",
+      "korean": "트윈",
       "eyebrow": "TOGETHER, WITH ROOM FOR YOU",
       "description": "하루의 이야기는 함께 나누고,\n잠드는 자리는 각자의 편안함으로.\n동행의 리듬을 생각하는 선택.",
       "features": [
@@ -236,9 +236,39 @@ window.ARVO = {
       "fine": "트윈·트윈 VIP의 침대 구성과 이용 인원은 예약 채널에서 비교해 주세요.",
       "photos": [
         {
-          "src": "assets/images/twin-room.webp",
-          "alt": "두 개의 침대가 나란히 놓인 트윈 계열 객실",
-          "caption": "함께 머물면서, 각자의 잠자리를."
+          "src": "assets/images/arvo-twin-02.webp",
+          "alt": "트윈 객실 · 객실 전경",
+          "caption": "트윈 객실 · 객실 전경"
+        },
+        {
+          "src": "assets/images/arvo-twin-03.webp",
+          "alt": "트윈 객실 · 두 개의 침대와 헤드보드",
+          "caption": "트윈 객실 · 두 개의 침대와 헤드보드"
+        },
+        {
+          "src": "assets/images/arvo-twin-04.webp",
+          "alt": "트윈 객실 · TV와 테이블·의자",
+          "caption": "트윈 객실 · TV와 테이블·의자"
+        },
+        {
+          "src": "assets/images/arvo-twin-05.webp",
+          "alt": "트윈 객실 · 욕조와 샤워 공간",
+          "caption": "트윈 객실 · 욕조와 샤워 공간"
+        },
+        {
+          "src": "assets/images/arvo-twin-06.webp",
+          "alt": "트윈 객실 · 욕실 입구와 화장대",
+          "caption": "트윈 객실 · 욕실 입구와 화장대"
+        },
+        {
+          "src": "assets/images/arvo-twin-07.webp",
+          "alt": "트윈 객실 · TV와 휴식 공간",
+          "caption": "트윈 객실 · TV와 휴식 공간"
+        },
+        {
+          "src": "assets/images/arvo-twin-08.webp",
+          "alt": "트윈 객실 · 세면대와 샤워 공간",
+          "caption": "트윈 객실 · 세면대와 샤워 공간"
         }
       ]
     },
